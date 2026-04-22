@@ -1,1 +1,1 @@
-<meta http-equiv="refresh" content="0; url=./Chapter-0:-Introduction">
+<meta http-equiv="refresh" content="0; url=https://github.com/ApparentlyPlus/GatOS/wiki/Chapter-0:-Introduction">
