@@ -1,4 +1,4 @@
-# Chapter 0: Introduction
+# Introduction
 
 Welcome to GatOS’s documentation! This is your guide to the internals of GatOS.
 
