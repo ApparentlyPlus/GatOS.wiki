@@ -1,1 +1,1 @@
-Welcome to the GatOS wiki!
+<meta http-equiv="refresh" content="0; url=./Chapter-0:-Introduction">
